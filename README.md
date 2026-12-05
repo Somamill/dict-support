@@ -1,5 +1,7 @@
 # dict. offline Japanese dictionary support
 
+<img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/dict.webp" width="72" height="72" alt="">
+
 Support and privacy for dict., an offline Japanese dictionary for looking up words from Kotoba Atlas.
 
 [Get help](SUPPORT.md) · [Privacy policy](PRIVACY.md) · [Kotoba Atlas](https://github.com/Somamill/kotoba-atlas)
