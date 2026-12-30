@@ -1,5 +1,7 @@
 # dict. offline Japanese dictionary support
 
+[Download dict. for iPhone, iPad and Mac](https://apps.apple.com/app/id6836307774)
+
 <img src="https://raw.githubusercontent.com/Somamill/dot-brand-kit/main/products/icons/dict.webp" width="72" height="72" alt="">
 
 Support and privacy for dict., an offline Japanese dictionary for looking up words from Kotoba Atlas.
